@@ -1,0 +1,4 @@
+name: Dusk
+version: ${project.version}
+author: Thomazz
+main: me.iskaldor.anticheat.Anticheat
